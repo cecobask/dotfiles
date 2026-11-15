@@ -1,54 +1,18 @@
-{{ range .tap.common -}}
+{{ range (concat .tap.common (index .tap .profile)) -}}
 tap {{ . | quote }}, trusted: true
 {{ end }}
-{{- range .tap.personal -}}
-tap {{ . | quote }}, trusted: true
-{{ end }}
-{{- range .tap.work -}}
-tap {{ . | quote }}, trusted: true
-{{ end }}
-{{ range .brew.common -}}
+{{ range (concat .brew.common (index .brew .profile)) -}}
 brew {{ . | quote }}
 {{ end }}
-{{- range .brew.personal -}}
-brew {{ . | quote }}
-{{ end }}
-{{- range .brew.work -}}
-brew {{ . | quote }}
-{{ end }}
-{{ range .cask.common -}}
+{{ range (concat .cask.common (index .cask .profile)) -}}
 cask {{ . | quote }}
 {{ end }}
-{{- range .cask.personal -}}
-cask {{ . | quote }}
-{{ end }}
-{{- range .cask.work -}}
-cask {{ . | quote }}
-{{ end }}
-{{ range .mas.common -}}
+{{ range (concat .mas.common (index .mas .profile)) -}}
 mas {{ .name | quote }}, id: {{ .id }}
 {{ end }}
-{{- range .mas.personal -}}
-mas {{ .name | quote }}, id: {{ .id }}
-{{ end }}
-{{- range .mas.work -}}
-mas {{ .name | quote }}, id: {{ .id }}
-{{ end }}
-{{ range .vscode.common -}}
+{{ range (concat .vscode.common (index .vscode .profile)) -}}
 vscode {{ . | quote }}
 {{ end }}
-{{- range .vscode.personal -}}
-vscode {{ . | quote }}
-{{ end }}
-{{- range .vscode.work -}}
-vscode {{ . | quote }}
-{{ end }}
-{{ range .go.common -}}
-go {{ . | quote }}
-{{ end }}
-{{- range .go.personal -}}
-go {{ . | quote }}
-{{ end }}
-{{- range .go.work -}}
+{{ range (concat .go.common (index .go .profile)) -}}
 go {{ . | quote }}
 {{ end }}
