@@ -90,5 +90,6 @@ vscode:
 go:
   common: []
   personal:
+  - github.com/home-operations/flate/cmd/flate
   - github.com/jsonnet-bundler/jsonnet-bundler/cmd/jb
   work: []
