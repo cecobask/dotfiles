@@ -51,9 +51,9 @@ brew:
 cask:
   common:
   - bruno
-  - ghostty
   - google-chrome
   - karabiner-elements
+  - kitty
   - logi-options+
   - monitorcontrol
   - raycast
