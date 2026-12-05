@@ -2,6 +2,7 @@ tap:
   common:
   - derailed/k9s
   - fluxcd/tap
+  - nklmilojevic/sofka
   - terraform-linters/tap
   personal:
   - siderolabs/tap
@@ -28,6 +29,7 @@ brew:
   - kustomize
   - make
   - mas
+  - nklmilojevic/sofka/sofka
   - podman
   - shellcheck
   - shfmt
