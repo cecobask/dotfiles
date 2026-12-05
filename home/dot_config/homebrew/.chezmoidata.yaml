@@ -90,7 +90,9 @@ vscode:
   work: []
 
 go:
-  common: []
+  common:
+  - github.com/go-delve/delve/cmd/dlv
+  - golang.org/x/tools/gopls
   personal:
   - github.com/home-operations/flate/cmd/flate
   - github.com/jsonnet-bundler/jsonnet-bundler/cmd/jb
