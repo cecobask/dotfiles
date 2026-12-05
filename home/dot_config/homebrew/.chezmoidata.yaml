@@ -51,6 +51,7 @@ brew:
 cask:
   common:
   - bruno
+  - font-jetbrains-mono
   - google-chrome
   - karabiner-elements
   - kitty
